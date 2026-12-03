@@ -5,10 +5,10 @@
   처음에 'Windows의 PC 보호'가 뜨면 추가 정보 → 실행. 지우기: 설정 → 앱 → 모아팡 확대그리기.
   받는 주소: https://github.com/sadacaca37/moapang-downloads/raw/main/moapang-zoom-setup-1.1.0.exe
 - 만드는 법(소스): 모아팡 저장소(비공개)의 desktop/zoom
-- **`wongyeokpang-teacher-1.2.6.exe` — 원격팡 선생님용 (윈도우)**, **`wongyeokpang-student-1.2.6.exe` — 원격팡 학생용 (윈도우)**. 설치 없이 두 번 눌러 실행(한 파일).
-  선생님용은 처음에 모아팡 선생님 계정으로 로그인, 방화벽 창이 뜨면 허용. 학생용은 한 번 켜면 이 컴퓨터에 스스로 깔림(관리자 권한 없이, 바탕 화면 '원격팡 학생'). 모아팡 학생 화면의 설치 안내로 받으면 이름·방번호·선생님 컴퓨터 주소가 파일 이름에 들어 있어 묻지 않고 연결. 선생님이 🌐 웹 원격팡을 켜도(인터넷으로) 선생님 프로그램을 켜도(같은 망) 저절로 연결. 이미 켜져 있는 옛 판이 있으면 새 파일이 그걸 끄고 바꿔 깔음.
+- **`wongyeokpang-teacher-1.2.7.exe` — 원격팡 선생님용 (윈도우)**, **`wongyeokpang-student-1.2.7.exe` — 원격팡 학생용 (윈도우)**. 설치 없이 두 번 눌러 실행(한 파일).
+  선생님용은 한 번 켜면 이 컴퓨터에 깔리고(바탕 화면·시작 메뉴 '원격팡', 모아팡의 [💻 원격팡 프로그램 켜기]로도 켜짐), 처음에 모아팡 선생님 계정으로 로그인, 방화벽 창이 뜨면 허용. 학생용은 한 번 켜면 이 컴퓨터에 스스로 깔림(관리자 권한 없이, 바탕 화면 '원격팡 학생'). 모아팡 학생 화면의 설치 안내로 받으면 이름·방번호·선생님 컴퓨터 주소가 파일 이름에 들어 있어 묻지 않고 연결. 선생님이 🌐 웹 원격팡을 켜도(인터넷으로) 선생님 프로그램을 켜도(같은 망) 저절로 연결. 이미 켜져 있는 옛 판이 있으면 새 파일이 그걸 끄고 바꿔 깔음.
   처음에 'Windows의 PC 보호'가 뜨면 추가 정보 → 실행. 크롬북 · 태블릿은 설치 없이 모아팡 원격팡 '🌐 웹에서 바로'로.
-  받는 주소: https://github.com/sadacaca37/moapang-downloads/raw/main/wongyeokpang-teacher-1.2.6.exe · https://github.com/sadacaca37/moapang-downloads/raw/main/wongyeokpang-student-1.2.6.exe
+  받는 주소: https://github.com/moapang/downloads/raw/main/wongyeokpang-teacher-1.2.7.exe · https://github.com/moapang/downloads/raw/main/wongyeokpang-student-1.2.7.exe
   만드는 법(소스): 모아팡 저장소(비공개)의 desktop/wongyeok
 
 이 저장소는 받기 파일만 두는 곳이에요. 사이트 코드는 들어 있지 않아요.
